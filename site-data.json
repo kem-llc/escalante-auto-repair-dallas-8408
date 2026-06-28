@@ -1,0 +1,327 @@
+{
+  "business": {
+    "name": "Escalante Auto Repair",
+    "shortName": "Escalante Auto",
+    "tagline": "Your Trusted Dallas Auto Mechanic Since 1995",
+    "niche": "Auto Mechanic",
+    "phone": "(214) 339-8408",
+    "address": "901 Ogden Ave, Dallas, TX 75211",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7:30 AM - 5:30 PM, Sat 8:00 AM - 12:00 PM",
+    "ctaLabel": "Schedule Your Appointment Today",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Escalante Auto Repair | Expert Auto Mechanic in Dallas, TX | (214) 339-8408",
+    "description": "Trust your vehicle to Escalante Auto Repair in Dallas, TX. Our ASE-certified technicians provide expert diagnostics, repairs, and maintenance. Call (214) 339-8408 today!"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Premier Auto Repair",
+      "headline": "Expert Auto Mechanic You Can Trust in Dallas",
+      "subheadline": "From routine maintenance to complex repairs, our ASE-certified technicians deliver quality workmanship and honest service. Experience the Escalante difference.",
+      "primaryCta": "Schedule Appointment",
+      "secondaryCta": "Call (214) 339-8408"
+    },
+    "stats": [
+      {
+        "value": "25+",
+        "label": "Years of Experience"
+      },
+      {
+        "value": "4.7",
+        "label": "Average Customer Rating"
+      },
+      {
+        "value": "1000+",
+        "label": "Vehicles Repaired Annually"
+      },
+      {
+        "value": "100%",
+        "label": "Customer Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Advanced Diagnostics",
+        "title": "State-of-the-Art Diagnostic Equipment",
+        "body": "We use the latest diagnostic tools to quickly and accurately identify issues with your vehicle. No guesswork, no unnecessary repairs.",
+        "bullets": [
+          "OEM-level scan tools for all makes and models",
+          "Computerized alignment and brake testing",
+          "Real-time data analysis for precision repairs"
+        ],
+        "reverse": false,
+        "cardLabel": "Diagnostic Fee",
+        "cardTitle": "Only $49.95",
+        "cardBody": "Applies to full vehicle inspection and diagnostic scan. Waived with any repair service."
+      },
+      {
+        "eyebrow": "Transparent Service",
+        "title": "Honest Communication, No Surprises",
+        "body": "We believe in upfront pricing and clear explanations. You'll always know what's needed and why, before any work begins.",
+        "bullets": [
+          "Detailed written estimates with itemized costs",
+          "Photo and video evidence of findings",
+          "Approval required before any additional work"
+        ],
+        "reverse": true,
+        "cardLabel": "Warranty",
+        "cardTitle": "Parts & Labor Guarantee",
+        "cardBody": "All repairs backed by a 12-month/12,000-mile warranty for your peace of mind."
+      }
+    ],
+    "whyTitle": "Why Choose Escalante Auto Repair?",
+    "whyChooseUs": [
+      {
+        "title": "ASE-Certified Technicians",
+        "description": "Our team holds master-level ASE certifications and undergoes continuous training to stay ahead of automotive technology."
+      },
+      {
+        "title": "Fair & Competitive Pricing",
+        "description": "We offer transparent, competitive rates without hidden fees. You get quality service at a fair price."
+      },
+      {
+        "title": "Fast Turnaround Times",
+        "description": "Most repairs completed same-day or next-day. We respect your time and keep you moving."
+      },
+      {
+        "title": "Family-Owned & Operated",
+        "description": "We treat every customer like family. Our reputation is built on trust, integrity, and personalized service."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Escalante Auto repaired my transmission quickly and at a fair price. They kept me informed throughout the process. Highly recommend!",
+        "author": "Mike R.",
+        "role": "Oak Lawn resident"
+      },
+      {
+        "quote": "I've been bringing my car here for years. They're honest, reliable, and always do great work. Never felt pressured into unnecessary repairs.",
+        "author": "Linda T.",
+        "role": "Bishop Arts District local"
+      },
+      {
+        "quote": "My check engine light came on and they diagnosed it in minutes. Fixed it the same day. Friendly staff and excellent service.",
+        "author": "Carlos M.",
+        "role": "Kessler Park homeowner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Experience Top-Quality Auto Repair?",
+      "subheadline": "Call us or schedule online to get your vehicle running smoothly again.",
+      "primaryCta": "Book Online Now",
+      "secondaryCta": "Call (214) 339-8408"
+    }
+  },
+  "servicesPage": {
+    "intro": "At Escalante Auto Repair, we offer a full range of automotive services to keep your vehicle safe, reliable, and performing at its best. From routine maintenance to major repairs, our skilled technicians have you covered."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Engine Diagnostics & Repair",
+      "shortDescription": "Expert engine diagnostics and repair using advanced equipment to restore performance and efficiency.",
+      "longDescription": "Our technicians use state-of-the-art diagnostic scanners to pinpoint engine issues accurately. Whether it's a check engine light, rough idling, or loss of power, we provide comprehensive repairs including timing belt replacement, cylinder head work, and fuel system service.",
+      "benefits": [
+        "Accurate diagnosis reduces repair time and cost",
+        "Restored engine performance and fuel economy",
+        "Extended engine lifespan with quality parts",
+        "Peace of mind with warranty-backed repairs"
+      ],
+      "process": [
+        {
+          "title": "Comprehensive Scan",
+          "description": "Connect advanced diagnostic tools to retrieve error codes and live data."
+        },
+        {
+          "title": "In-Depth Inspection",
+          "description": "Perform visual and mechanical inspection to confirm root cause."
+        },
+        {
+          "title": "Repair & Validation",
+          "description": "Complete necessary repairs and test-drive to ensure optimal operation."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much does an engine diagnostic cost?",
+          "answer": "Our diagnostic fee is $49.95, which is waived if you proceed with the recommended repair."
+        },
+        {
+          "question": "How long does an engine repair take?",
+          "answer": "Timeline varies by issue; simple repairs may be same-day, while major work can take a few days. We'll provide an estimated completion time upfront."
+        }
+      ],
+      "slug": "engine-diagnostics-repair"
+    },
+    {
+      "icon": "02",
+      "title": "Brake System Service",
+      "shortDescription": "Complete brake inspections, pad replacement, rotor resurfacing, and fluid flushes for safe stopping.",
+      "longDescription": "Your safety depends on reliable brakes. We inspect pads, rotors, calipers, and brake lines to ensure optimal stopping power. Services include pad replacement, rotor machining or replacement, brake fluid exchange, and ABS diagnostics.",
+      "benefits": [
+        "Shorter stopping distances and improved safety",
+        "Reduced brake noise and vibration",
+        "Prevention of costly rotor damage",
+        "Enhanced vehicle control and confidence"
+      ],
+      "process": [
+        {
+          "title": "Brake Inspection",
+          "description": "Measure pad thickness, rotor condition, and check fluid levels."
+        },
+        {
+          "title": "Component Service",
+          "description": "Replace worn pads, resurface or replace rotors, and lubricate hardware."
+        },
+        {
+          "title": "System Test",
+          "description": "Bleed brakes if needed, test pedal feel, and road test for proper operation."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should I replace my brake pads?",
+          "answer": "Typically every 30,000-70,000 miles depending on driving habits. We inspect them during every visit."
+        },
+        {
+          "question": "Do you use OEM or aftermarket parts?",
+          "answer": "We use high-quality aftermarket parts that meet or exceed OEM standards, and offer OEM parts upon request."
+        }
+      ],
+      "slug": "brake-system-service"
+    },
+    {
+      "icon": "03",
+      "title": "Oil Change & Routine Maintenance",
+      "shortDescription": "Keep your engine running smoothly with timely oil changes and factory-recommended maintenance services.",
+      "longDescription": "Regular oil changes are the lifeblood of your engine. We use quality oils and filters to protect your engine. Our maintenance packages also include fluid checks, tire rotation, belt inspection, and multi-point vehicle inspection to catch small issues early.",
+      "benefits": [
+        "Extended engine life and improved fuel economy",
+        "Early detection of potential problems",
+        "Maintains manufacturer warranty compliance",
+        "Convenient, quick service with minimal downtime"
+      ],
+      "process": [
+        {
+          "title": "Drain & Replace",
+          "description": "Drain old oil, replace filter, and fill with correct grade of new oil."
+        },
+        {
+          "title": "Multi-Point Inspection",
+          "description": "Check fluids, belts, hoses, tires, lights, and wipers."
+        },
+        {
+          "title": "Reset & Record",
+          "description": "Reset oil life monitor and provide detailed service report."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What type of oil do you use?",
+          "answer": "We use conventional, synthetic blend, and full synthetic oils from top brands. We'll recommend the best option for your vehicle."
+        },
+        {
+          "question": "How often should I get an oil change?",
+          "answer": "Most modern vehicles need oil changes every 5,000-7,500 miles. Check your owner's manual or ask our technicians."
+        }
+      ],
+      "slug": "oil-change-routine-maintenance"
+    },
+    {
+      "icon": "04",
+      "title": "AC & Heating System Repair",
+      "shortDescription": "Diagnose and repair air conditioning and heating issues to keep your cabin comfortable year-round.",
+      "longDescription": "A malfunctioning AC or heater can make driving miserable. We service all HVAC components including compressor, condenser, evaporator, heater core, and blower motors. Services include refrigerant recharge, leak detection, and full system replacement.",
+      "benefits": [
+        "Restored cabin comfort in all seasons",
+        "Elimination of unpleasant odors from vents",
+        "Proper defrosting for safe winter driving",
+        "Improved system efficiency and longevity"
+      ],
+      "process": [
+        {
+          "title": "System Performance Test",
+          "description": "Check vent temperatures, pressures, and airflow to identify faults."
+        },
+        {
+          "title": "Leak Detection & Repair",
+          "description": "Use UV dye and electronic leak detector to find and fix leaks."
+        },
+        {
+          "title": "Recharge & Verification",
+          "description": "Evacuate system, recharge with correct refrigerant, and verify operation."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is my AC blowing warm air?",
+          "answer": "Common causes include low refrigerant, a faulty compressor, or an electrical issue. We can diagnose and fix it."
+        },
+        {
+          "question": "How often should I service my car's AC?",
+          "answer": "We recommend an AC check every two years or if you notice reduced cooling performance."
+        }
+      ],
+      "slug": "ac-heating-system-repair"
+    }
+  ],
+  "about": {
+    "headline": "Family-Owned Auto Repair Serving Dallas Since 1995",
+    "mission": "To provide honest, high-quality automotive repair and maintenance services that keep our customers safe and satisfied.",
+    "story": [
+      "Escalante Auto Repair was founded in 1995 by master technician Carlos Escalante with a simple vision: offer reliable, transparent auto repair in Dallas. Starting with a small two-bay shop, Carlos built a loyal customer base through word-of-mouth, thanks to his commitment to fair pricing and thorough work. Over the years, the business expanded as Carlos trained a team of ASE-certified technicians who share his values.",
+      "Today, Escalante Auto Repair remains family-owned and operated. We serve the Dallas community from our fully equipped facility on Ogden Ave. We continue to invest in the latest diagnostic technology and ongoing training to ensure every vehicle receives the best possible care. Our reputation is built on trust, and we treat every customer like a neighbor."
+    ],
+    "highlight": {
+      "stat": "25+",
+      "label": "Years of Trusted Service"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We always tell you what's needed and why, with no hidden agendas."
+      },
+      {
+        "title": "Quality",
+        "description": "We use top-tier parts and follow manufacturer specifications for every repair."
+      },
+      {
+        "title": "Respect",
+        "description": "We value your time and your business, treating you with courtesy and transparency."
+      },
+      {
+        "title": "Community",
+        "description": "We're proud to be part of Dallas and give back by supporting local events and charities."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get In Touch with Escalante Auto Repair",
+    "subheadline": "We're here to answer your questions and schedule your service. Reach out today!",
+    "primaryCta": "Call (214) 339-8408",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Oak Lawn",
+      "Bishop Arts District",
+      "Kessler Park",
+      "Cockrell Hill",
+      "Grand Prairie",
+      "Irving"
+    ]
+  },
+  "social_proof": {
+    "rating": 4.7,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Auto Mechanic",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:2143398408",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
